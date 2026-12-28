@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "typecheck": "tsc -p tsconfig.app.json --noUnusedLocals false --noUnusedParameters false --erasableSyntaxOnly false && tsc -p tsconfig.node.json",
     "lint": "eslint .",
     "preview": "vite preview"
   },
